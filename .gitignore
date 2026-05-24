@@ -1,0 +1,13 @@
+# Scraped / duplicate folders (not needed for deploy)
+_DataURI/
+**/cdn.jsdelivr.net/
+**/cdnjs.cloudflare.com/
+**/code.jquery.com/
+**/www.google-analytics.com/
+**/www.googletagmanager.com/
+**/dennissnellenberg.com/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+*.log
